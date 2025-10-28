@@ -1,0 +1,9 @@
+[package]
+name = "edittogether"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+automerge = "0.7.1"
+autosurgeon = "0.9.0"
+gpui = { git = "https://github.com/zed-industries/zed", version = "*" }
